@@ -1,0 +1,27 @@
+# --- Virtual Environment ---
+# Excludes your local python environment files
+myenv/
+
+# --- Environment Variables / Secrets ---
+# Crucial: Keeps your API keys and credentials secure
+.env
+
+# --- Python Cache ---
+# Excludes precompiled python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Local Data & Documents ---
+# Excludes your local source documents and knowledge base data
+data/
+docs/
+
+# --- Jupyter Notebook Checkpoints ---
+# Excludes background auto-save files from prompt_engineering.ipynb
+.ipynb_checkpoints/
+
+# --- OS System Files ---
+.DS_Store
+Thumbs.db
